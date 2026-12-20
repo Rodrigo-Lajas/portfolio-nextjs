@@ -22,7 +22,7 @@ export default function Page() {
                     <p data-aos="fade-left" className="flex items-center justify-center m-4 bg-clip-text text-transparent bg-gradient-to-r from-lime-400 to-lime-100 text-2xl font-bold leading-normal">Creo sitios web a medida para que tu negocio tenga una imagen profesional y confiable.</p>
                     <a
                         data-aos="fade-up"
-                        href="https://ig.me/m/rodrigolajas.dev"
+                        href="mailto:contacto@rodrigolajas.com.ar"
                         target="_blank"
                         rel="noopener noreferrer"
                         className="m-4 inline-block rounded-lg bg-lime-400 px-6 py-3 text-lg font-bold text-gray-900 transition hover:bg-lime-300"
@@ -56,7 +56,7 @@ export default function Page() {
                     <a href='https://www.linkedin.com/in/rodrigolajas/' target="_blank" rel="noopener noreferrer" className="mt-2 text-blue-500">Mi perfil de Linkedin</a>
                 </div>
 
-                <div className="flex flex-col items-center justify-center text-center">
+                {/*<div className="flex flex-col items-center justify-center text-center">
                     <span className="p-3 text-blue-500 rounded-full bg-gray-500">
                         <Image src="/images/mail-svgrepo-com.svg" width={24} height={24} alt='mail' className="w-6 h-6" />
                     </span>
@@ -64,7 +64,7 @@ export default function Page() {
                     <h2 className="mt-4 text-lg font-medium text-white">Mail</h2>
                     <p className="mt-2 text-gray-500">Contáctame para cualquier consulta o colaboración.</p>
                     <a href='mailto:rodrigolajas18@gmail.com' target="_blank" rel="noopener noreferrer" className="mt-2 text-blue-500">Envíame un correo</a>
-                </div>
+                </div>*/}
             </div>
 
         </section>
